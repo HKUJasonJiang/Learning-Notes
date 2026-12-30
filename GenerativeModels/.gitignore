@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+*.npz
+*.npy
+*.json
+*.bin
+!dd21-train.bin
+!dd21-forward.bin
+!dd22-test.bin
+.venv/
